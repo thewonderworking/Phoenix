@@ -1,0 +1,7 @@
+Check,Result
+total_rows,4
+total_columns,51
+missing_values,4
+duplicate_rows,0
+has_combined_risk_index,True
+has_anomaly_features,True
